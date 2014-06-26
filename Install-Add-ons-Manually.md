@@ -9,8 +9,7 @@ To install either, simply copy the folder you got/downloaded into the appropriat
 
 ## Linux
 ### Ubuntu:
-Make sure you have sufficient rights to create files in `/usr/share/games/supertuxkart/data/`.
-Place add-on folders for karts or tracks/arenas in `/usr/share/games/supertuxkart/data/karts` or `/usr/share/games/supertuxkart/data/tracks`, respectively.
+Place add-on folders for karts or tracks/arenas in `/home/konsti/.local/share/supertuxkart/addons/karts` or `/home/konsti/.local/share/supertuxkart/addons/tracks`, respectively.
 
 If you downloaded an add-on's zip file from [stkaddons.net](http://stkaddons.net/), you will need to unzip it to an empty directory (named according to the name of the add-on, to not be confusing) and copy that entire folder to the correct `data` subdirectory.
 
