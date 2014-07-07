@@ -1,0 +1,3 @@
+Stkaddons supports translations throughout most of the user interface. Currently translations exist in 15 languages.
+
+You can submit translations for stkaddons via [launchpad](https://translations.launchpad.net/stk/stkaddons). Translations are not automatically synchronized, so if you have completed a translation please notify the team so that we can pull in your work. (The easiest way to notify us would be to file an issue.)
