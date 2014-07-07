@@ -1,1 +1,3 @@
 Welcome to the stkaddons wiki!
+
+There is some information about stkaddons.net located in this wiki. The source can be found [here](https://github.com/supertuxkart/stkaddons). If you think you have encountered a bug, please report it to the [bug tracker](https://github.com/supertuxkart/stkaddons/issues?state=open). Futher questions can be posted to the [SuperTuxKart forums](http://forum.freegamedev.net/viewforum.php?f=16).
