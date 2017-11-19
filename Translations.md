@@ -1,3 +1,3 @@
-STK-addons supports translations throughout most of the user interface. Currently translations exist in 15 languages.
+STK-addons supports translations throughout most of the user interface. Currently translations exist in more than 30 languages.
 
-You can submit translations for stk-addons via [launchpad](https://translations.launchpad.net/stk/stkaddons). Translations are not automatically synchronized, so if you have completed a translation please notify the team so that we can pull in your work. (The easiest way to notify us would be to file an issue.)
+You can submit translations for stk-addons via [Transifex](https://www.transifex.com/supertuxkart/supertuxkart/). As alternative you could just create [pull request](https://github.com/supertuxkart/stk-addons/pulls) or [issue](https://github.com/supertuxkart/stk-addons/issues).
