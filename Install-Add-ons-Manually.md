@@ -18,3 +18,9 @@ Right-click on the SuperTuxKart application, and select _Show Package Contents_.
 You are then in the data directory of SuperTuxKart. Simply add tracks or arenas to the /track directory, and karts to the /kart directory there.
 
 If you downloaded an add-on's zip file from [stkaddons.net](http://stkaddons.net/), you will need to unzip it to an empty directory (named according to the name of the add-on, to not be confusing) and copy that entire folder to the correct `data` subdirectory.
+
+## Android
+### Internal memory
+Place add-on folders for karts or tracks/arenas in `/sdcard/stk/data/karts` or `/sdcard/stk/data/tracks`, respectively.
+### External memory (inserted microSD card)
+(Info should be added soon)
